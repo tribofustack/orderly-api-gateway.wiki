@@ -70,7 +70,7 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 </div>
 
 <p align="center">
-  <a target="blank"><img src="assets/arch.png" width="1200" alt="Legend" style="border-radius:10px;" /></a>
+  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/arch.png" width="1200" alt="Legend" style="border-radius:10px;" /></a>
 </p>
 
 
