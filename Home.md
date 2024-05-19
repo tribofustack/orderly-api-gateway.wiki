@@ -44,14 +44,14 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 ### Event Storming
 
 <div align="center">
-  <img src="assets/event-storming.png" alt="Event Storming" style="border-radius:10px;"/>
+  <img src="https://github.com/tribofustack/orderly-api/blob/main/.github/event-storming.png" alt="Event Storming" style="border-radius:10px;"/>
 </div>
 
 
 ## Context Map
 
 <p align="center">
-  <a target="blank"><img src="assets/contexts.png" width="1000" alt="DDD Context Map" style="border-radius:10px;" /></a>
+  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/contexts.png" width="1000" alt="DDD Context Map" style="border-radius:10px;" /></a>
 </p>
 
 <br>
@@ -60,7 +60,7 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 </div>
 
 <p align="center">
-  <a target="blank"><img src="assets/usecase.png" height="400" alt="Create order Usecase" style="border-radius:10px;" /></a>
+  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/usecase.png" height="400" alt="Create order Usecase" style="border-radius:10px;" /></a>
 </p>
 
 <br>
@@ -79,7 +79,7 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 #### - Message Broker
 
 <p align="center">
-  <a target="blank"><img src="assets/broker.png" width="850" alt="Legend" style="border-radius:10px;" /></a>
+  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/broker.png" width="850" alt="Legend" style="border-radius:10px;" /></a>
 </p>
 
 <br>
