@@ -44,7 +44,7 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 ### Event Storming
 
 <div align="center">
-  <img src="./.github/event-storming.png" alt="Event Storming" style="border-radius:10px;"/>
+  <img src="./assets/event-storming.png" alt="Event Storming" style="border-radius:10px;"/>
 </div>
 
 
@@ -79,7 +79,7 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 #### - Message Broker
 
 <p align="center">
-  <a target="blank"><img src="./docs/images/broker.png" width="850" alt="Legend" style="border-radius:10px;" /></a>
+  <a target="blank"><img src="./assets/broker.png" width="850" alt="Legend" style="border-radius:10px;" /></a>
 </p>
 
 <br>
