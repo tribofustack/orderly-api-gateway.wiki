@@ -1,6 +1,10 @@
 <br>
 
+<div align="center">
+
 ## Implementação do Padrão Saga Coreografado com Filas e Microserviços
+
+</div>
 
 ### Contexto
 Estamos desenvolvendo um sistema distribuído composto por vários microserviços que precisam coordenar transações distribuídas. A coordenação das transações precisa ser resiliente a falhas e deve garantir a consistência eventual. Após analisar as opções de padrões de coordenação de transações distribuídas, consideramos os padrões Orquestrado e Coreografado.
@@ -28,6 +32,18 @@ Decidimos implementar o padrão Saga Coreografado usando filas e microserviços 
 
 <br><br>
 
+## Fluxo 
+
+<div align="center">
+
+![flow](https://github.com/user-attachments/assets/76948b3a-5999-4f9a-8b3c-cf7fe6e02350)
+![subtitle flow](https://github.com/user-attachments/assets/a1d46948-0493-449c-9d5e-bb19bf60a031)
+![internal flow](https://github.com/user-attachments/assets/bc8ca3a9-bfd8-4121-8909-e1df13bb415f)
+
+</div>
+
+<br>
+
 ## System Design
 
 <div align="center">
@@ -38,14 +54,20 @@ Decidimos implementar o padrão Saga Coreografado usando filas e microserviços 
 </div>
 <br>
 
-## Fluxo 
+
+<br>
+
+## Message broker 
 
 <div align="center">
 
-![flow](https://github.com/user-attachments/assets/76948b3a-5999-4f9a-8b3c-cf7fe6e02350)
-![subtitle flow](https://github.com/user-attachments/assets/a1d46948-0493-449c-9d5e-bb19bf60a031)
+<img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/broker.png" width="1000" alt="Legend" style="border-radius:10px;" />
+
+![message broker](https://github.com/user-attachments/assets/1acae9fe-217c-4117-a5d5-90e774a662e3)
 
 </div>
+
+<br>
 
 <br><br>
 
