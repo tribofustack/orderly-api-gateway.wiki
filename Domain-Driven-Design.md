@@ -55,26 +55,6 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 </p>
 
 <br>
-<div align="center">
-  <h2>Use cases</h2>
-</div>
-
-<p align="center">
-  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/usecase.png" height="400" alt="Create order Usecase" style="border-radius:10px;" /></a>
-</p>
-
-<br>
-
-<div align="center">
-  <h2>Architecture</h2>
-</div>
-
-<p align="center">
-  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/arch.png" width="1200" alt="Legend" style="border-radius:10px;" /></a>
-</p>
-
-
-<br>
 
 #### - Message Broker
 
@@ -83,4 +63,3 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
 </p>
 
 <br>
-
