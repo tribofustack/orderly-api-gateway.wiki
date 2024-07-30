@@ -54,12 +54,5 @@ Domain-Driven Design (DDD) is an approach to developing software for complex nee
   <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/contexts.png" width="1000" alt="DDD Context Map" style="border-radius:10px;" /></a>
 </p>
 
-<br>
-
-#### - Message Broker
-
-<p align="center">
-  <a target="blank"><img src="https://github.com/tribofustack/orderly-api-gateway/blob/main/assets/broker.png" width="850" alt="Legend" style="border-radius:10px;" /></a>
-</p>
 
 <br>
